@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEVIXA Notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<header>
+  <div class="logo">DEVIXA <span>Notes</span></div>
+  <div class="note-count" id="note-count">0 notes</div>
+</header>
+
+<div class="wrapper">
+  <div class="form-section">
+    <div class="form-row">
+      <div>
+        <div class="field-label">Note Title</div>
+        <input type="text" id="note-title" placeholder="Give your note a title…" maxlength="80">
+        <div class="field-label" style="margin-top:14px">Note Content</div>
+        <textarea id="note-body" placeholder="Write your note here…"></textarea>
+      </div>
+      <div>
+        <div class="field-label">Importance</div>
+        <div class="importance-group">
+          <button class="imp-btn" data-val="low"><span class="dot"></span>Low</button>
+          <button class="imp-btn active" data-val="medium"><span class="dot"></span>Medium</button>
+          <button class="imp-btn" data-val="high"><span class="dot"></span>High</button>
+          <button class="imp-btn" data-val="critical"><span class="dot"></span>Critical</button>
+        </div>
+      </div>
+    </div>
+    <button class="add-btn" id="add-btn">+ Add Note</button>
+  </div>
+
+  <div class="filter-bar">
+    <span>Filter:</span>
+    <button class="filter-chip active" data-filter="all">All</button>
+    <button class="filter-chip" data-filter="low">Low</button>
+    <button class="filter-chip" data-filter="medium">Medium</button>
+    <button class="filter-chip" data-filter="high">High</button>
+    <button class="filter-chip" data-filter="critical">Critical</button>
+  </div>
+
+  <div class="notes-grid" id="notes-grid"></div>
+</div>
+
+<footer>
+  Website made by <a href="https://devixa.dev" target="_blank">devixa.dev</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
